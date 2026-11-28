@@ -1,29 +1,5 @@
 [
   {
-    "titleSlug": "minimum-value-of-merged-integers",
-    "submissionId": "2186716502",
-    "timestamp": 1793509409,
-    "isToday": false
-  },
-  {
-    "titleSlug": "nim-game",
-    "submissionId": "2186164670",
-    "timestamp": 1793448588,
-    "isToday": false
-  },
-  {
-    "titleSlug": "ugly-number",
-    "submissionId": "2186157323",
-    "timestamp": 1793447697,
-    "isToday": false
-  },
-  {
-    "titleSlug": "reverse-bits",
-    "submissionId": "2186147465",
-    "timestamp": 1793446462,
-    "isToday": false
-  },
-  {
     "titleSlug": "nth-highest-salary",
     "submissionId": "2186139331",
     "timestamp": 1793445483,

@@ -20,6 +20,26 @@
       "questionFrontendId": "404",
       "submissionId": "2187180706",
       "syncedAt": "2026-11-28T17:22:45.869Z"
+    },
+    "minimum-value-of-merged-integers": {
+      "questionFrontendId": "4097",
+      "submissionId": "2186716502",
+      "syncedAt": "2026-11-28T23:02:26.846Z"
+    },
+    "nim-game": {
+      "questionFrontendId": "292",
+      "submissionId": "2186164670",
+      "syncedAt": "2026-11-28T23:02:26.923Z"
+    },
+    "ugly-number": {
+      "questionFrontendId": "263",
+      "submissionId": "2186157323",
+      "syncedAt": "2026-11-28T23:02:27.025Z"
+    },
+    "reverse-bits": {
+      "questionFrontendId": "190",
+      "submissionId": "2186147465",
+      "syncedAt": "2026-11-28T23:02:27.092Z"
     }
   }
 }
