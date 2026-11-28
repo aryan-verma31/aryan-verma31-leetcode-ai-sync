@@ -1,1 +1,1460 @@
-[]
+[
+  {
+    "titleSlug": "minimum-value-of-merged-integers",
+    "submissionId": "2186716502",
+    "timestamp": 1793509409,
+    "isToday": false
+  },
+  {
+    "titleSlug": "nim-game",
+    "submissionId": "2186164670",
+    "timestamp": 1793448588,
+    "isToday": false
+  },
+  {
+    "titleSlug": "ugly-number",
+    "submissionId": "2186157323",
+    "timestamp": 1793447697,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reverse-bits",
+    "submissionId": "2186147465",
+    "timestamp": 1793446462,
+    "isToday": false
+  },
+  {
+    "titleSlug": "nth-highest-salary",
+    "submissionId": "2186139331",
+    "timestamp": 1793445483,
+    "isToday": false
+  },
+  {
+    "titleSlug": "second-highest-salary",
+    "submissionId": "2186131216",
+    "timestamp": 1793444531,
+    "isToday": false
+  },
+  {
+    "titleSlug": "best-time-to-buy-and-sell-stock-ii",
+    "submissionId": "2186016150",
+    "timestamp": 1793430835,
+    "isToday": false
+  },
+  {
+    "titleSlug": "path-sum-ii",
+    "submissionId": "2186013113",
+    "timestamp": 1793430514,
+    "isToday": false
+  },
+  {
+    "titleSlug": "path-sum",
+    "submissionId": "2186002311",
+    "timestamp": 1793429464,
+    "isToday": false
+  },
+  {
+    "titleSlug": "check-if-n-and-its-double-exist",
+    "submissionId": "2185309316",
+    "timestamp": 1793343971,
+    "isToday": false
+  },
+  {
+    "titleSlug": "flipping-an-image",
+    "submissionId": "2185302052",
+    "timestamp": 1793343271,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-duplicates-from-sorted-array-ii",
+    "submissionId": "2185294371",
+    "timestamp": 1793342571,
+    "isToday": false
+  },
+  {
+    "titleSlug": "mirror-distance-of-an-integer",
+    "submissionId": "2185032298",
+    "timestamp": 1793302402,
+    "isToday": false
+  },
+  {
+    "titleSlug": "construct-uniform-parity-array-i",
+    "submissionId": "2185028757",
+    "timestamp": 1793302009,
+    "isToday": false
+  },
+  {
+    "titleSlug": "happy-number",
+    "submissionId": "2185015445",
+    "timestamp": 1793300579,
+    "isToday": false
+  },
+  {
+    "titleSlug": "palindrome-number",
+    "submissionId": "2185008814",
+    "timestamp": 1793299961,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sum-of-number-and-its-reverse",
+    "submissionId": "2184967900",
+    "timestamp": 1793297078,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-the-digits-that-divide-a-number",
+    "submissionId": "2184956353",
+    "timestamp": 1793296370,
+    "isToday": false
+  },
+  {
+    "titleSlug": "n-th-tribonacci-number",
+    "submissionId": "2184941293",
+    "timestamp": 1793295443,
+    "isToday": false
+  },
+  {
+    "titleSlug": "perfect-number",
+    "submissionId": "2184920768",
+    "timestamp": 1793294164,
+    "isToday": false
+  },
+  {
+    "titleSlug": "integer-to-roman",
+    "submissionId": "2184159213",
+    "timestamp": 1793210076,
+    "isToday": false
+  },
+  {
+    "titleSlug": "insertion-sort-list",
+    "submissionId": "2183423743",
+    "timestamp": 1793131950,
+    "isToday": false
+  },
+  {
+    "titleSlug": "partition-list",
+    "submissionId": "2183423002",
+    "timestamp": 1793131855,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-nodes-from-linked-list",
+    "submissionId": "2182461546",
+    "timestamp": 1793035835,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
+    "submissionId": "2182297180",
+    "timestamp": 1793024891,
+    "isToday": false
+  },
+  {
+    "titleSlug": "delete-the-middle-node-of-a-linked-list",
+    "submissionId": "2182286842",
+    "timestamp": 1793024143,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-duplicates-from-sorted-list-ii",
+    "submissionId": "2181660272",
+    "timestamp": 1792953184,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reverse-nodes-in-k-group",
+    "submissionId": "2181631936",
+    "timestamp": 1792951312,
+    "isToday": false
+  },
+  {
+    "titleSlug": "merge-k-sorted-lists",
+    "submissionId": "2181623890",
+    "timestamp": 1792950764,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reverse-linked-list-ii",
+    "submissionId": "2181593307",
+    "timestamp": 1792948710,
+    "isToday": false
+  },
+  {
+    "titleSlug": "rotate-list",
+    "submissionId": "2181589895",
+    "timestamp": 1792948473,
+    "isToday": false
+  },
+  {
+    "titleSlug": "add-two-numbers-ii",
+    "submissionId": "2181568050",
+    "timestamp": 1792946964,
+    "isToday": false
+  },
+  {
+    "titleSlug": "add-two-numbers",
+    "submissionId": "2181455243",
+    "timestamp": 1792938060,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reorder-list",
+    "submissionId": "2181375174",
+    "timestamp": 1792931595,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sort-list",
+    "submissionId": "2181364296",
+    "timestamp": 1792930584,
+    "isToday": false
+  },
+  {
+    "titleSlug": "swap-nodes-in-pairs",
+    "submissionId": "2181359659",
+    "timestamp": 1792930137,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-nth-node-from-end-of-list",
+    "submissionId": "2181356320",
+    "timestamp": 1792929820,
+    "isToday": false
+  },
+  {
+    "titleSlug": "intersection-of-two-linked-lists",
+    "submissionId": "2181353539",
+    "timestamp": 1792929544,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-frequency-staircase-subarrays-i",
+    "submissionId": "2181037839",
+    "timestamp": 1792899448,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximize-sum-after-at-most-k-digit-rearrangements",
+    "submissionId": "2181022102",
+    "timestamp": 1792898614,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-digit-score",
+    "submissionId": "2180999454",
+    "timestamp": 1792897532,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-subarrays-with-loose-bounds",
+    "submissionId": "2180538425",
+    "timestamp": 1792853197,
+    "isToday": false
+  },
+  {
+    "titleSlug": "difference-between-peaks-and-valleys",
+    "submissionId": "2180518702",
+    "timestamp": 1792852692,
+    "isToday": false
+  },
+  {
+    "titleSlug": "merge-two-sorted-lists",
+    "submissionId": "2180489850",
+    "timestamp": 1792851396,
+    "isToday": false
+  },
+  {
+    "titleSlug": "palindrome-linked-list",
+    "submissionId": "2180483260",
+    "timestamp": 1792850874,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-duplicates-from-sorted-list",
+    "submissionId": "2180332188",
+    "timestamp": 1792836505,
+    "isToday": false
+  },
+  {
+    "titleSlug": "linked-list-cycle-ii",
+    "submissionId": "2180323952",
+    "timestamp": 1792835752,
+    "isToday": false
+  },
+  {
+    "titleSlug": "linked-list-cycle",
+    "submissionId": "2180319886",
+    "timestamp": 1792835354,
+    "isToday": false
+  },
+  {
+    "titleSlug": "delete-node-in-a-linked-list",
+    "submissionId": "2180316487",
+    "timestamp": 1792835008,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-linked-list-elements",
+    "submissionId": "2180311819",
+    "timestamp": 1792834530,
+    "isToday": false
+  },
+  {
+    "titleSlug": "broken-calculator",
+    "submissionId": "2179996623",
+    "timestamp": 1792786922,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-ice-cream-bars",
+    "submissionId": "2179990918",
+    "timestamp": 1792786134,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sum-of-square-numbers",
+    "submissionId": "2179925892",
+    "timestamp": 1792779708,
+    "isToday": false
+  },
+  {
+    "titleSlug": "bag-of-tokens",
+    "submissionId": "2179897993",
+    "timestamp": 1792777883,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-difference-between-node-and-ancestor",
+    "submissionId": "2179883388",
+    "timestamp": 1792776941,
+    "isToday": false
+  },
+  {
+    "titleSlug": "array-nesting",
+    "submissionId": "2179838376",
+    "timestamp": 1792773998,
+    "isToday": false
+  },
+  {
+    "titleSlug": "middle-of-the-linked-list",
+    "submissionId": "2179241632",
+    "timestamp": 1792714421,
+    "isToday": false
+  },
+  {
+    "titleSlug": "convert-binary-number-in-a-linked-list-to-integer",
+    "submissionId": "2179239721",
+    "timestamp": 1792713949,
+    "isToday": false
+  },
+  {
+    "titleSlug": "add-digits",
+    "submissionId": "2178628771",
+    "timestamp": 1792655162,
+    "isToday": false
+  },
+  {
+    "titleSlug": "jump-game",
+    "submissionId": "2178615533",
+    "timestamp": 1792653818,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-three-consecutive-integers-that-sum-to-a-given-number",
+    "submissionId": "2178606948",
+    "timestamp": 1792652998,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sort-the-students-by-their-kth-score",
+    "submissionId": "2178592932",
+    "timestamp": 1792651768,
+    "isToday": false
+  },
+  {
+    "titleSlug": "bitwise-and-of-numbers-range",
+    "submissionId": "2178295618",
+    "timestamp": 1792610309,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sum-of-two-integers",
+    "submissionId": "2178287182",
+    "timestamp": 1792609560,
+    "isToday": false
+  },
+  {
+    "titleSlug": "single-number-iii",
+    "submissionId": "2178283455",
+    "timestamp": 1792609235,
+    "isToday": false
+  },
+  {
+    "titleSlug": "angles-of-a-triangle",
+    "submissionId": "2178266945",
+    "timestamp": 1792607945,
+    "isToday": false
+  },
+  {
+    "titleSlug": "minimum-operations-to-transform-array-into-alternating-prime",
+    "submissionId": "2178247296",
+    "timestamp": 1792606708,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sum-of-primes-between-number-and-its-reverse",
+    "submissionId": "2178225524",
+    "timestamp": 1792605460,
+    "isToday": false
+  },
+  {
+    "titleSlug": "product-of-array-except-self",
+    "submissionId": "2178199672",
+    "timestamp": 1792604039,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-gap",
+    "submissionId": "2176974884",
+    "timestamp": 1792492484,
+    "isToday": false
+  },
+  {
+    "titleSlug": "partition-array-according-to-given-pivot",
+    "submissionId": "2176969411",
+    "timestamp": 1792492005,
+    "isToday": false
+  },
+  {
+    "titleSlug": "password-strength",
+    "submissionId": "2176963587",
+    "timestamp": 1792491486,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-total-number-of-colored-cells",
+    "submissionId": "2176923935",
+    "timestamp": 1792487785,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sort-vowels-in-a-string",
+    "submissionId": "2176907750",
+    "timestamp": 1792486242,
+    "isToday": false
+  },
+  {
+    "titleSlug": "boats-to-save-people",
+    "submissionId": "2176896411",
+    "timestamp": 1792485122,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-first-and-last-position-of-element-in-sorted-array",
+    "submissionId": "2176563511",
+    "timestamp": 1792439693,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-minimum-in-rotated-sorted-array-ii",
+    "submissionId": "2176546611",
+    "timestamp": 1792437860,
+    "isToday": false
+  },
+  {
+    "titleSlug": "peak-index-in-a-mountain-array",
+    "submissionId": "2176542280",
+    "timestamp": 1792437441,
+    "isToday": false
+  },
+  {
+    "titleSlug": "stone-game",
+    "submissionId": "2176533494",
+    "timestamp": 1792436610,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-dominant-nodes-in-a-binary-tree",
+    "submissionId": "2176412782",
+    "timestamp": 1792428413,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sum-root-to-leaf-numbers",
+    "submissionId": "2176208759",
+    "timestamp": 1792413281,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-pruning",
+    "submissionId": "2176200411",
+    "timestamp": 1792412516,
+    "isToday": false
+  },
+  {
+    "titleSlug": "smallest-string-starting-from-leaf",
+    "submissionId": "2176192729",
+    "timestamp": 1792411812,
+    "isToday": false
+  },
+  {
+    "titleSlug": "subarray-product-less-than-k",
+    "submissionId": "2176164371",
+    "timestamp": 1792409097,
+    "isToday": false
+  },
+  {
+    "titleSlug": "minimum-size-subarray-sum",
+    "submissionId": "2176154395",
+    "timestamp": 1792408201,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-average-subarray-i",
+    "submissionId": "2176145084",
+    "timestamp": 1792407351,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-the-duplicate-number",
+    "submissionId": "2176133896",
+    "timestamp": 1792406327,
+    "isToday": false
+  },
+  {
+    "titleSlug": "powx-n",
+    "submissionId": "2175632201",
+    "timestamp": 1792346701,
+    "isToday": false
+  },
+  {
+    "titleSlug": "kth-largest-element-in-an-array",
+    "submissionId": "2175453809",
+    "timestamp": 1792333238,
+    "isToday": false
+  },
+  {
+    "titleSlug": "longest-mountain-in-array",
+    "submissionId": "2175432651",
+    "timestamp": 1792331572,
+    "isToday": false
+  },
+  {
+    "titleSlug": "transpose-matrix",
+    "submissionId": "2175419528",
+    "timestamp": 1792330536,
+    "isToday": false
+  },
+  {
+    "titleSlug": "rotate-image",
+    "submissionId": "2175416144",
+    "timestamp": 1792330261,
+    "isToday": false
+  },
+  {
+    "titleSlug": "matrix-diagonal-sum",
+    "submissionId": "2175413682",
+    "timestamp": 1792330062,
+    "isToday": false
+  },
+  {
+    "titleSlug": "kth-smallest-element-in-a-sorted-matrix",
+    "submissionId": "2175395305",
+    "timestamp": 1792328497,
+    "isToday": false
+  },
+  {
+    "titleSlug": "battleships-in-a-board",
+    "submissionId": "2175378197",
+    "timestamp": 1792326933,
+    "isToday": false
+  },
+  {
+    "titleSlug": "convert-1d-array-into-2d-array",
+    "submissionId": "2174560760",
+    "timestamp": 1792241345,
+    "isToday": false
+  },
+  {
+    "titleSlug": "apply-operations-to-an-array",
+    "submissionId": "2174542936",
+    "timestamp": 1792239527,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-the-middle-index-in-array",
+    "submissionId": "2174534082",
+    "timestamp": 1792238580,
+    "isToday": false
+  },
+  {
+    "titleSlug": "left-and-right-sum-differences",
+    "submissionId": "2174530489",
+    "timestamp": 1792238201,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-all-duplicates-in-an-array",
+    "submissionId": "2174519685",
+    "timestamp": 1792237063,
+    "isToday": false
+  },
+  {
+    "titleSlug": "can-make-arithmetic-progression-from-sequence",
+    "submissionId": "2174122618",
+    "timestamp": 1792178919,
+    "isToday": false
+  },
+  {
+    "titleSlug": "largest-number-at-least-twice-of-others",
+    "submissionId": "2174116805",
+    "timestamp": 1792178233,
+    "isToday": false
+  },
+  {
+    "titleSlug": "monotonic-array",
+    "submissionId": "2174105803",
+    "timestamp": 1792177045,
+    "isToday": false
+  },
+  {
+    "titleSlug": "height-checker",
+    "submissionId": "2174098523",
+    "timestamp": 1792176293,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-all-numbers-disappeared-in-an-array",
+    "submissionId": "2174089973",
+    "timestamp": 1792175497,
+    "isToday": false
+  },
+  {
+    "titleSlug": "plus-one",
+    "submissionId": "2174078818",
+    "timestamp": 1792174701,
+    "isToday": false
+  },
+  {
+    "titleSlug": "increasing-order-search-tree",
+    "submissionId": "2174037055",
+    "timestamp": 1792171782,
+    "isToday": false
+  },
+  {
+    "titleSlug": "all-elements-in-two-binary-search-trees",
+    "submissionId": "2174025795",
+    "timestamp": 1792171007,
+    "isToday": false
+  },
+  {
+    "titleSlug": "house-robber-iii",
+    "submissionId": "2174014271",
+    "timestamp": 1792170194,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-cameras",
+    "submissionId": "2172847183",
+    "timestamp": 1792052722,
+    "isToday": false
+  },
+  {
+    "titleSlug": "range-sum-of-bst",
+    "submissionId": "2172826164",
+    "timestamp": 1792050467,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-mode-in-binary-search-tree",
+    "submissionId": "2172820558",
+    "timestamp": 1792049870,
+    "isToday": false
+  },
+  {
+    "titleSlug": "minimum-distance-between-bst-nodes",
+    "submissionId": "2172800168",
+    "timestamp": 1792047895,
+    "isToday": false
+  },
+  {
+    "titleSlug": "minimum-absolute-difference-in-bst",
+    "submissionId": "2172792236",
+    "timestamp": 1792047241,
+    "isToday": false
+  },
+  {
+    "titleSlug": "roman-to-integer",
+    "submissionId": "2172377010",
+    "timestamp": 1791999268,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-nesting-depth-of-the-parentheses",
+    "submissionId": "2172336246",
+    "timestamp": 1791996926,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-outermost-parentheses",
+    "submissionId": "2172208434",
+    "timestamp": 1791988220,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-subarrays-with-sum",
+    "submissionId": "2172193896",
+    "timestamp": 1791987173,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-number-of-nice-subarrays",
+    "submissionId": "2171405274",
+    "timestamp": 1791910671,
+    "isToday": false
+  },
+  {
+    "titleSlug": "max-consecutive-ones-iii",
+    "submissionId": "2171363331",
+    "timestamp": 1791908319,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-points-you-can-obtain-from-cards",
+    "submissionId": "2171239345",
+    "timestamp": 1791900312,
+    "isToday": false
+  },
+  {
+    "titleSlug": "recover-binary-search-tree",
+    "submissionId": "2171076451",
+    "timestamp": 1791887250,
+    "isToday": false
+  },
+  {
+    "titleSlug": "convert-sorted-list-to-binary-search-tree",
+    "submissionId": "2171068236",
+    "timestamp": 1791886584,
+    "isToday": false
+  },
+  {
+    "titleSlug": "convert-sorted-array-to-binary-search-tree",
+    "submissionId": "2171058938",
+    "timestamp": 1791885869,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-product-of-splitted-binary-tree",
+    "submissionId": "2170267372",
+    "timestamp": 1791815535,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-good-nodes-in-binary-tree",
+    "submissionId": "2170238789",
+    "timestamp": 1791813666,
+    "isToday": false
+  },
+  {
+    "titleSlug": "check-completeness-of-a-binary-tree",
+    "submissionId": "2170218610",
+    "timestamp": 1791812275,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-tilt",
+    "submissionId": "2169847909",
+    "timestamp": 1791781385,
+    "isToday": false
+  },
+  {
+    "titleSlug": "kth-largest-sum-in-a-binary-tree",
+    "submissionId": "2169501071",
+    "timestamp": 1791738845,
+    "isToday": false
+  },
+  {
+    "titleSlug": "minimum-depth-of-binary-tree",
+    "submissionId": "2169308959",
+    "timestamp": 1791725945,
+    "isToday": false
+  },
+  {
+    "titleSlug": "two-sum-iv-input-is-a-bst",
+    "submissionId": "2169276285",
+    "timestamp": 1791723583,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-search-tree-iterator",
+    "submissionId": "2169265450",
+    "timestamp": 1791722768,
+    "isToday": false
+  },
+  {
+    "titleSlug": "construct-binary-search-tree-from-preorder-traversal",
+    "submissionId": "2169035881",
+    "timestamp": 1791703605,
+    "isToday": false
+  },
+  {
+    "titleSlug": "kth-smallest-element-in-a-bst",
+    "submissionId": "2169023319",
+    "timestamp": 1791702640,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-level-sum-of-a-binary-tree",
+    "submissionId": "2168504438",
+    "timestamp": 1791654355,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-largest-value-in-each-tree-row",
+    "submissionId": "2168467027",
+    "timestamp": 1791652184,
+    "isToday": false
+  },
+  {
+    "titleSlug": "average-of-levels-in-binary-tree",
+    "submissionId": "2168447760",
+    "timestamp": 1791651029,
+    "isToday": false
+  },
+  {
+    "titleSlug": "univalued-binary-tree",
+    "submissionId": "2168233320",
+    "timestamp": 1791642949,
+    "isToday": false
+  },
+  {
+    "titleSlug": "flip-equivalent-binary-trees",
+    "submissionId": "2168224614",
+    "timestamp": 1791642509,
+    "isToday": false
+  },
+  {
+    "titleSlug": "subtree-of-another-tree",
+    "submissionId": "2168211083",
+    "timestamp": 1791641492,
+    "isToday": false
+  },
+  {
+    "titleSlug": "merge-two-binary-trees",
+    "submissionId": "2167937409",
+    "timestamp": 1791617489,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-level-order-traversal-ii",
+    "submissionId": "2167925083",
+    "timestamp": 1791616407,
+    "isToday": false
+  },
+  {
+    "titleSlug": "lowest-common-ancestor-of-a-binary-search-tree",
+    "submissionId": "2167591586",
+    "timestamp": 1791570689,
+    "isToday": false
+  },
+  {
+    "titleSlug": "validate-binary-search-tree",
+    "submissionId": "2167583964",
+    "timestamp": 1791570236,
+    "isToday": false
+  },
+  {
+    "titleSlug": "delete-node-in-a-bst",
+    "submissionId": "2167469499",
+    "timestamp": 1791563485,
+    "isToday": false
+  },
+  {
+    "titleSlug": "insert-into-a-binary-search-tree",
+    "submissionId": "2167451581",
+    "timestamp": 1791562351,
+    "isToday": false
+  },
+  {
+    "titleSlug": "search-in-a-binary-search-tree",
+    "submissionId": "2167429294",
+    "timestamp": 1791560836,
+    "isToday": false
+  },
+  {
+    "titleSlug": "first-missing-positive",
+    "submissionId": "2166094103",
+    "timestamp": 1791445293,
+    "isToday": false
+  },
+  {
+    "titleSlug": "flatten-binary-tree-to-linked-list",
+    "submissionId": "2165727652",
+    "timestamp": 1791404206,
+    "isToday": false
+  },
+  {
+    "titleSlug": "count-complete-tree-nodes",
+    "submissionId": "2165718217",
+    "timestamp": 1791403193,
+    "isToday": false
+  },
+  {
+    "titleSlug": "lowest-common-ancestor-of-a-binary-tree",
+    "submissionId": "2165708826",
+    "timestamp": 1791402255,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-maximum-path-sum",
+    "submissionId": "2164666407",
+    "timestamp": 1791315384,
+    "isToday": false
+  },
+  {
+    "titleSlug": "symmetric-tree",
+    "submissionId": "2164648930",
+    "timestamp": 1791313944,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-right-side-view",
+    "submissionId": "2164632411",
+    "timestamp": 1791312722,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-zigzag-level-order-traversal",
+    "submissionId": "2164494433",
+    "timestamp": 1791305875,
+    "isToday": false
+  },
+  {
+    "titleSlug": "diameter-of-binary-tree",
+    "submissionId": "2164463805",
+    "timestamp": 1791304431,
+    "isToday": false
+  },
+  {
+    "titleSlug": "balanced-binary-tree",
+    "submissionId": "2164312540",
+    "timestamp": 1791296090,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-level-order-traversal",
+    "submissionId": "2164287197",
+    "timestamp": 1791294615,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-a-peak-element-ii",
+    "submissionId": "2163064795",
+    "timestamp": 1791199985,
+    "isToday": false
+  },
+  {
+    "titleSlug": "search-a-2d-matrix-ii",
+    "submissionId": "2162177266",
+    "timestamp": 1791123173,
+    "isToday": false
+  },
+  {
+    "titleSlug": "search-a-2d-matrix",
+    "submissionId": "2162167226",
+    "timestamp": 1791122545,
+    "isToday": false
+  },
+  {
+    "titleSlug": "median-of-two-sorted-arrays",
+    "submissionId": "2162124083",
+    "timestamp": 1791119819,
+    "isToday": false
+  },
+  {
+    "titleSlug": "kth-missing-positive-number",
+    "submissionId": "2161839920",
+    "timestamp": 1791097351,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-pivot-index",
+    "submissionId": "2161420304",
+    "timestamp": 1791054756,
+    "isToday": false
+  },
+  {
+    "titleSlug": "insert-interval",
+    "submissionId": "2161408541",
+    "timestamp": 1791053760,
+    "isToday": false
+  },
+  {
+    "titleSlug": "container-with-most-water",
+    "submissionId": "2161372636",
+    "timestamp": 1791051376,
+    "isToday": false
+  },
+  {
+    "titleSlug": "two-sum-ii-input-array-is-sorted",
+    "submissionId": "2161351823",
+    "timestamp": 1791050204,
+    "isToday": false
+  },
+  {
+    "titleSlug": "third-maximum-number",
+    "submissionId": "2161329106",
+    "timestamp": 1791048934,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-product-subarray",
+    "submissionId": "2161253672",
+    "timestamp": 1791044485,
+    "isToday": false
+  },
+  {
+    "titleSlug": "merge-intervals",
+    "submissionId": "2161150250",
+    "timestamp": 1791037374,
+    "isToday": false
+  },
+  {
+    "titleSlug": "4sum",
+    "submissionId": "2160828478",
+    "timestamp": 1791011414,
+    "isToday": false
+  },
+  {
+    "titleSlug": "3sum",
+    "submissionId": "2160804930",
+    "timestamp": 1791009759,
+    "isToday": false
+  },
+  {
+    "titleSlug": "majority-element",
+    "submissionId": "2160432055",
+    "timestamp": 1790963741,
+    "isToday": false
+  },
+  {
+    "titleSlug": "pascals-triangle-ii",
+    "submissionId": "2160421924",
+    "timestamp": 1790963200,
+    "isToday": false
+  },
+  {
+    "titleSlug": "pascals-triangle",
+    "submissionId": "2160388489",
+    "timestamp": 1790961356,
+    "isToday": false
+  },
+  {
+    "titleSlug": "spiral-matrix",
+    "submissionId": "2160251348",
+    "timestamp": 1790952738,
+    "isToday": false
+  },
+  {
+    "titleSlug": "subarray-sum-equals-k",
+    "submissionId": "2160231379",
+    "timestamp": 1790951389,
+    "isToday": false
+  },
+  {
+    "titleSlug": "set-matrix-zeroes",
+    "submissionId": "2160223340",
+    "timestamp": 1790950860,
+    "isToday": false
+  },
+  {
+    "titleSlug": "baseball-game",
+    "submissionId": "2141252990",
+    "timestamp": 1789366178,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sort-array-by-parity-ii",
+    "submissionId": "2135599340",
+    "timestamp": 1788897251,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sort-array-by-parity",
+    "submissionId": "2135581214",
+    "timestamp": 1788895681,
+    "isToday": false
+  },
+  {
+    "titleSlug": "valid-perfect-square",
+    "submissionId": "2135573713",
+    "timestamp": 1788895095,
+    "isToday": false
+  },
+  {
+    "titleSlug": "rotate-array",
+    "submissionId": "2135568316",
+    "timestamp": 1788894713,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-the-smallest-divisor-given-a-threshold",
+    "submissionId": "2135224068",
+    "timestamp": 1788878195,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reverse-integer",
+    "submissionId": "2134219525",
+    "timestamp": 1788802420,
+    "isToday": false
+  },
+  {
+    "titleSlug": "koko-eating-bananas",
+    "submissionId": "2134201351",
+    "timestamp": 1788801639,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reverse-linked-list",
+    "submissionId": "2132956733",
+    "timestamp": 1788705825,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-peak-element",
+    "submissionId": "2132945604",
+    "timestamp": 1788705104,
+    "isToday": false
+  },
+  {
+    "titleSlug": "single-element-in-a-sorted-array",
+    "submissionId": "2132937706",
+    "timestamp": 1788704604,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-product-of-two-elements-in-an-array",
+    "submissionId": "2129336273",
+    "timestamp": 1788419907,
+    "isToday": false
+  },
+  {
+    "titleSlug": "how-many-numbers-are-smaller-than-the-current-number",
+    "submissionId": "2129324681",
+    "timestamp": 1788419135,
+    "isToday": false
+  },
+  {
+    "titleSlug": "number-of-steps-to-reduce-a-number-to-zero",
+    "submissionId": "2129315167",
+    "timestamp": 1788418577,
+    "isToday": false
+  },
+  {
+    "titleSlug": "jewels-and-stones",
+    "submissionId": "2129305448",
+    "timestamp": 1788418050,
+    "isToday": false
+  },
+  {
+    "titleSlug": "xor-operation-in-an-array",
+    "submissionId": "2128932956",
+    "timestamp": 1788379562,
+    "isToday": false
+  },
+  {
+    "titleSlug": "final-prices-with-a-special-discount-in-a-shop",
+    "submissionId": "2128927405",
+    "timestamp": 1788379035,
+    "isToday": false
+  },
+  {
+    "titleSlug": "number-of-good-pairs",
+    "submissionId": "2128914366",
+    "timestamp": 1788377905,
+    "isToday": false
+  },
+  {
+    "titleSlug": "fizz-buzz",
+    "submissionId": "2128908848",
+    "timestamp": 1788377467,
+    "isToday": false
+  },
+  {
+    "titleSlug": "add-two-integers",
+    "submissionId": "2128898358",
+    "timestamp": 1788376658,
+    "isToday": false
+  },
+  {
+    "titleSlug": "to-lower-case",
+    "submissionId": "2128893169",
+    "timestamp": 1788376286,
+    "isToday": false
+  },
+  {
+    "titleSlug": "intersection-of-two-arrays-ii",
+    "submissionId": "2128886181",
+    "timestamp": 1788375795,
+    "isToday": false
+  },
+  {
+    "titleSlug": "intersection-of-two-arrays",
+    "submissionId": "2128879708",
+    "timestamp": 1788375369,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-inorder-traversal",
+    "submissionId": "2128861443",
+    "timestamp": 1788374285,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-minimum-in-rotated-sorted-array",
+    "submissionId": "2128832904",
+    "timestamp": 1788372954,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sqrtx",
+    "submissionId": "2127105434",
+    "timestamp": 1788258705,
+    "isToday": false
+  },
+  {
+    "titleSlug": "search-in-rotated-sorted-array-ii",
+    "submissionId": "2127086039",
+    "timestamp": 1788257459,
+    "isToday": false
+  },
+  {
+    "titleSlug": "search-in-rotated-sorted-array",
+    "submissionId": "2127075243",
+    "timestamp": 1788256776,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-postorder-traversal",
+    "submissionId": "2125983103",
+    "timestamp": 1788172131,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-tree-preorder-traversal",
+    "submissionId": "2125981109",
+    "timestamp": 1788171992,
+    "isToday": false
+  },
+  {
+    "titleSlug": "invert-binary-tree",
+    "submissionId": "2125466239",
+    "timestamp": 1788121833,
+    "isToday": false
+  },
+  {
+    "titleSlug": "same-tree",
+    "submissionId": "2125461609",
+    "timestamp": 1788121302,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-depth-of-binary-tree",
+    "submissionId": "2125456533",
+    "timestamp": 1788120742,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-product-difference-between-two-pairs",
+    "submissionId": "2125446739",
+    "timestamp": 1788119708,
+    "isToday": false
+  },
+  {
+    "titleSlug": "build-array-from-permutation",
+    "submissionId": "2125380946",
+    "timestamp": 1788114492,
+    "isToday": false
+  },
+  {
+    "titleSlug": "kids-with-the-greatest-number-of-candies",
+    "submissionId": "2125374588",
+    "timestamp": 1788114151,
+    "isToday": false
+  },
+  {
+    "titleSlug": "shuffle-the-array",
+    "submissionId": "2125291153",
+    "timestamp": 1788109769,
+    "isToday": false
+  },
+  {
+    "titleSlug": "power-of-four",
+    "submissionId": "2122875646",
+    "timestamp": 1787921115,
+    "isToday": false
+  },
+  {
+    "titleSlug": "power-of-three",
+    "submissionId": "2122874121",
+    "timestamp": 1787920980,
+    "isToday": false
+  },
+  {
+    "titleSlug": "power-of-two",
+    "submissionId": "2122869326",
+    "timestamp": 1787920549,
+    "isToday": false
+  },
+  {
+    "titleSlug": "fibonacci-number",
+    "submissionId": "2122860553",
+    "timestamp": 1787919787,
+    "isToday": false
+  },
+  {
+    "titleSlug": "rearrange-array-elements-by-sign",
+    "submissionId": "2122839529",
+    "timestamp": 1787917805,
+    "isToday": false
+  },
+  {
+    "titleSlug": "best-time-to-buy-and-sell-stock",
+    "submissionId": "2122338125",
+    "timestamp": 1787861492,
+    "isToday": false
+  },
+  {
+    "titleSlug": "maximum-subarray",
+    "submissionId": "2122326596",
+    "timestamp": 1787860323,
+    "isToday": false
+  },
+  {
+    "titleSlug": "valid-anagram",
+    "submissionId": "2122242327",
+    "timestamp": 1787854430,
+    "isToday": false
+  },
+  {
+    "titleSlug": "contains-duplicate",
+    "submissionId": "2122229675",
+    "timestamp": 1787853820,
+    "isToday": false
+  },
+  {
+    "titleSlug": "search-insert-position",
+    "submissionId": "2122216181",
+    "timestamp": 1787853174,
+    "isToday": false
+  },
+  {
+    "titleSlug": "binary-search",
+    "submissionId": "2122208744",
+    "timestamp": 1787852824,
+    "isToday": false
+  },
+  {
+    "titleSlug": "squares-of-a-sorted-array",
+    "submissionId": "2122123369",
+    "timestamp": 1787848638,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-element",
+    "submissionId": "2121077111",
+    "timestamp": 1787764163,
+    "isToday": false
+  },
+  {
+    "titleSlug": "find-numbers-with-even-number-of-digits",
+    "submissionId": "2121032040",
+    "timestamp": 1787761997,
+    "isToday": false
+  },
+  {
+    "titleSlug": "richest-customer-wealth",
+    "submissionId": "2121020463",
+    "timestamp": 1787761418,
+    "isToday": false
+  },
+  {
+    "titleSlug": "concatenation-of-array",
+    "submissionId": "2120882229",
+    "timestamp": 1787753532,
+    "isToday": false
+  },
+  {
+    "titleSlug": "running-sum-of-1d-array",
+    "submissionId": "2120751130",
+    "timestamp": 1787745186,
+    "isToday": false
+  },
+  {
+    "titleSlug": "sort-colors",
+    "submissionId": "2119965708",
+    "timestamp": 1787678673,
+    "isToday": false
+  },
+  {
+    "titleSlug": "two-sum",
+    "submissionId": "2119760777",
+    "timestamp": 1787668692,
+    "isToday": false
+  },
+  {
+    "titleSlug": "single-number",
+    "submissionId": "2119738895",
+    "timestamp": 1787667553,
+    "isToday": false
+  },
+  {
+    "titleSlug": "max-consecutive-ones",
+    "submissionId": "2119734225",
+    "timestamp": 1787667300,
+    "isToday": false
+  },
+  {
+    "titleSlug": "missing-number",
+    "submissionId": "2118568423",
+    "timestamp": 1787583370,
+    "isToday": false
+  },
+  {
+    "titleSlug": "reverse-string",
+    "submissionId": "2118306612",
+    "timestamp": 1787567088,
+    "isToday": false
+  },
+  {
+    "titleSlug": "convert-the-temperature",
+    "submissionId": "2118302299",
+    "timestamp": 1787566813,
+    "isToday": false
+  },
+  {
+    "titleSlug": "merge-sorted-array",
+    "submissionId": "2118296394",
+    "timestamp": 1787566445,
+    "isToday": false
+  },
+  {
+    "titleSlug": "move-zeroes",
+    "submissionId": "2117665577",
+    "timestamp": 1787507359,
+    "isToday": false
+  },
+  {
+    "titleSlug": "check-if-array-is-sorted-and-rotated",
+    "submissionId": "2110596343",
+    "timestamp": 1786993454,
+    "isToday": false
+  },
+  {
+    "titleSlug": "remove-duplicates-from-sorted-array",
+    "submissionId": "2110220783",
+    "timestamp": 1786975976,
+    "isToday": false
+  }
+]

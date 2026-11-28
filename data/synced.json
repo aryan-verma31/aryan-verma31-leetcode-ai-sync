@@ -1,4 +1,25 @@
 {
-  "historyBootstrapped": false,
-  "synced": {}
+  "historyBootstrapped": true,
+  "synced": {
+    "unique-binary-search-trees": {
+      "questionFrontendId": "96",
+      "submissionId": "2189728117",
+      "syncedAt": "2026-11-28T17:22:45.603Z"
+    },
+    "find-bottom-left-tree-value": {
+      "questionFrontendId": "513",
+      "submissionId": "2188820287",
+      "syncedAt": "2026-11-28T17:22:45.697Z"
+    },
+    "maximum-product-pair-with-target-sum": {
+      "questionFrontendId": "4074",
+      "submissionId": "2188819874",
+      "syncedAt": "2026-11-28T17:22:45.787Z"
+    },
+    "sum-of-left-leaves": {
+      "questionFrontendId": "404",
+      "submissionId": "2187180706",
+      "syncedAt": "2026-11-28T17:22:45.869Z"
+    }
+  }
 }
