@@ -1,29 +1,5 @@
 [
   {
-    "titleSlug": "nth-highest-salary",
-    "submissionId": "2186139331",
-    "timestamp": 1793445483,
-    "isToday": false
-  },
-  {
-    "titleSlug": "second-highest-salary",
-    "submissionId": "2186131216",
-    "timestamp": 1793444531,
-    "isToday": false
-  },
-  {
-    "titleSlug": "best-time-to-buy-and-sell-stock-ii",
-    "submissionId": "2186016150",
-    "timestamp": 1793430835,
-    "isToday": false
-  },
-  {
-    "titleSlug": "path-sum-ii",
-    "submissionId": "2186013113",
-    "timestamp": 1793430514,
-    "isToday": false
-  },
-  {
     "titleSlug": "path-sum",
     "submissionId": "2186002311",
     "timestamp": 1793429464,

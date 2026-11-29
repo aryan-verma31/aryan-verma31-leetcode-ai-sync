@@ -40,6 +40,26 @@
       "questionFrontendId": "190",
       "submissionId": "2186147465",
       "syncedAt": "2026-11-28T23:02:27.092Z"
+    },
+    "nth-highest-salary": {
+      "questionFrontendId": "177",
+      "submissionId": "2186139331",
+      "syncedAt": "2026-11-29T23:26:26.309Z"
+    },
+    "second-highest-salary": {
+      "questionFrontendId": "176",
+      "submissionId": "2186131216",
+      "syncedAt": "2026-11-29T23:26:26.489Z"
+    },
+    "best-time-to-buy-and-sell-stock-ii": {
+      "questionFrontendId": "122",
+      "submissionId": "2186016150",
+      "syncedAt": "2026-11-29T23:26:26.585Z"
+    },
+    "path-sum-ii": {
+      "questionFrontendId": "113",
+      "submissionId": "2186013113",
+      "syncedAt": "2026-11-29T23:26:26.706Z"
     }
   }
 }
