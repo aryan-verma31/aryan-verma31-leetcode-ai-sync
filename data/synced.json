@@ -60,6 +60,26 @@
       "questionFrontendId": "113",
       "submissionId": "2186013113",
       "syncedAt": "2026-11-29T23:26:26.706Z"
+    },
+    "path-sum": {
+      "questionFrontendId": "112",
+      "submissionId": "2186002311",
+      "syncedAt": "2026-12-01T08:00:01.350Z"
+    },
+    "check-if-n-and-its-double-exist": {
+      "questionFrontendId": "1346",
+      "submissionId": "2185309316",
+      "syncedAt": "2026-12-01T08:00:01.526Z"
+    },
+    "flipping-an-image": {
+      "questionFrontendId": "832",
+      "submissionId": "2185302052",
+      "syncedAt": "2026-12-01T08:00:01.660Z"
+    },
+    "remove-duplicates-from-sorted-array-ii": {
+      "questionFrontendId": "80",
+      "submissionId": "2185294371",
+      "syncedAt": "2026-12-01T08:00:01.803Z"
     }
   }
 }

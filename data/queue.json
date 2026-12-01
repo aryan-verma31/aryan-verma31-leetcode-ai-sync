@@ -1,29 +1,5 @@
 [
   {
-    "titleSlug": "path-sum",
-    "submissionId": "2186002311",
-    "timestamp": 1793429464,
-    "isToday": false
-  },
-  {
-    "titleSlug": "check-if-n-and-its-double-exist",
-    "submissionId": "2185309316",
-    "timestamp": 1793343971,
-    "isToday": false
-  },
-  {
-    "titleSlug": "flipping-an-image",
-    "submissionId": "2185302052",
-    "timestamp": 1793343271,
-    "isToday": false
-  },
-  {
-    "titleSlug": "remove-duplicates-from-sorted-array-ii",
-    "submissionId": "2185294371",
-    "timestamp": 1793342571,
-    "isToday": false
-  },
-  {
     "titleSlug": "mirror-distance-of-an-integer",
     "submissionId": "2185032298",
     "timestamp": 1793302402,
